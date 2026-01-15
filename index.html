@@ -6,17 +6,25 @@
   <title>Shree Dehydrated Foods | Export & Local Supplier</title>
   <style>
     body { font-family: Arial, sans-serif; margin: 0; background: #fff7f0; color: #333; }
-    header { background: #ffb74d; color: #4e2600; padding: 25px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 20px; }
+    header { background: #ffb74d; color: #4e2600; padding: 25px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px; text-align: center; }
     header img { height: 80px; border-radius: 10px; }
+    header div { max-width: 600px; }
     nav { background: #ffa726; padding: 12px; text-align: center; }
-    nav a { color: #4e2600; margin: 0 15px; text-decoration: none; font-weight: bold; }
-    section { padding: 40px 20px; max-width: 1100px; margin: auto; }
-    h2 { color: #e65100; }
-    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    nav a { color: #4e2600; margin: 0 10px; text-decoration: none; font-weight: bold; display: inline-block; }
+    section { padding: 30px 15px; max-width: 1100px; margin: auto; }
+    h2 { color: #e65100; font-size: 1.8em; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
     .card { background: #ffffff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
     .card img { width: 100%; border-radius: 8px; height: 180px; object-fit: cover; }
-    footer { background: #ffa726; color: #4e2600; text-align: center; padding: 15px; }
-    .btn { display: inline-block; background: #fb8c00; color: #fff; padding: 10px 20px; border-radius: 5px; text-decoration: none; }
+    footer { background: #ffa726; color: #4e2600; text-align: center; padding: 15px; font-size: 0.9em; }
+    .btn { display: inline-block; background: #fb8c00; color: #fff; padding: 10px 20px; border-radius: 5px; text-decoration: none; margin-top: 10px; }
+    @media (max-width: 768px) {
+      nav a { display: block; margin: 8px 0; }
+      header { flex-direction: column; text-align: center; }
+      header img { height: 70px; }
+      h2 { font-size: 1.5em; }
+      section { padding: 20px 10px; }
+    }
   </style>
 </head>
 <body>
@@ -93,7 +101,7 @@
 </section>
 
 <footer>
-  <p>© 2025 Shree Dehydrated Foods | All Rights Reserved</p>
+  <p>© 2026 Shree Dehydrated Foods | All Rights Reserved</p>
 </footer>
 
 </body>
